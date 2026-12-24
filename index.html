@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IV VAULT — Complete Air Jordan 4 Archive & Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Live Market Ticker -->
+  <div class="ticker" aria-label="Live Air Jordan 4 market feed">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="IV Vault home">
+        <span class="brand-mark">4</span>
+        <span class="brand-text">
+          <span class="brand-name">IV Vault</span>
+          <span class="brand-sub">Est. 1989 Archive</span>
+        </span>
+      </a>
+
+      <div class="header-search">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="searchInput" type="search" placeholder="Search Bred, White Cement, SB, RM, style code..." aria-label="Search Air Jordan 4 versions" autocomplete="off" />
+        <button class="clear-search" id="clearSearchBtn" type="button" aria-label="Clear search">&times;</button>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#evolution">All Versions</a>
+        <a href="#authenticity">Verification</a>
+        <button type="button" id="openOrdersNavBtn">Orders</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-sell-nav" type="button" id="openSellBtn">Sell a Pair</button>
+        <button class="icon-btn" type="button" id="openWishlistBtn" aria-label="Saved wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="count-badge" id="wishlistBadge">0</span>
+        </button>
+        <button class="icon-btn" type="button" id="openCartBtn" aria-label="Shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="count-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="pulse" aria-hidden="true"></span>
+            Complete 1989–2026 Jordan 4 Marketplace
+          </div>
+          <h1 class="hero-title">
+            Every<br />
+            Jordan <span class="accent">4</span><br />
+            Ever Made.
+          </h1>
+          <p class="hero-desc">
+            Shop every era of Tinker Hatfield’s iconic silhouette — from the original 1989 quartet to grail collaborations, skate-tuned Nike SB builds, low-cut Jordan 4 RM restomods, and 2026 Bin 23 reserves.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#catalog" class="btn btn-primary">
+              Explore All 32 Versions
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <button type="button" class="btn btn-outline" id="heroTimelineBtn">
+              View 1989–2026 Timeline
+            </button>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value" id="metricVersions">32</div>
+              <div class="metric-label">Verified Editions</div>
+            </div>
+            <div>
+              <div class="metric-value">100%</div>
+              <div class="metric-label">Legit Checked</div>
+            </div>
+            <div>
+              <div class="metric-value">37<span style="font-size:20px;color:var(--accent)">Y</span></div>
+              <div class="metric-label">1989–2026 Archive</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Spotlight -->
+        <div class="hero-spotlight" id="heroSpotlight" aria-label="Featured Jordan 4 showcase">
+          <div class="spotlight-stage">
+            <img id="spotlightImg" src="images/bred-reimagined.jpg" alt="Air Jordan 4 Bred Reimagined" />
+            <span class="spotlight-badge" id="spotlightBadge">OG Classic</span>
+            <span class="spotlight-year" id="spotlightYear">2024</span>
+          </div>
+          <div class="spotlight-footer">
+            <div>
+              <h2 class="spotlight-name" id="spotlightName">Bred Reimagined</h2>
+              <div class="spotlight-meta">
+                <span class="mono" id="spotlightCode">FV5029-006</span>
+                <span id="spotlightHeel">Nike Air Heel</span>
+              </div>
+            </div>
+            <div class="spotlight-price-wrap">
+              <div class="spotlight-price-label">Lowest Ask</div>
+              <div class="spotlight-price" id="spotlightPrice">$345</div>
+            </div>
+          </div>
+          <div class="spotlight-thumbs" id="spotlightThumbs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-bar" aria-label="Marketplace guarantees">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <div>
+            <div class="trust-title">10-Point Verification</div>
+            <div class="trust-sub">Stitching, UV tags, box label & weight</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div>
+            <div class="trust-title">Free Insured Shipping</div>
+            <div class="trust-sub">Complimentary on orders over $600</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div>
+            <div class="trust-title">Dynamic Size Pricing</div>
+            <div class="trust-sub">Live ask pricing from US 7 to US 13</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          </div>
+          <div>
+            <div class="trust-title">Sell With 8% Flat Fee</div>
+            <div class="trust-sub">Consign any deadstock or VNDS pair</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <div class="section-kicker">Full Silhouette Lineup</div>
+            <h2 class="section-title">Shop Jordan 4 Versions</h2>
+          </div>
+          <div class="catalog-count" id="catalogCount">Showing 32 of 32 editions</div>
+        </div>
+
+        <!-- Mobile Search Fallback -->
+        <div class="mobile-search-bar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="mobileSearchInput" type="search" placeholder="Search Bred, White Cement, SB, RM, style code..." aria-label="Search Air Jordan 4 versions" autocomplete="off" />
+        </div>
+
+        <!-- Category Pills -->
+        <div class="category-strip" id="categoryStrip" role="tablist" aria-label="Jordan 4 categories"></div>
+
+        <!-- Filter & View Toolbar -->
+        <div class="filter-toolbar">
+          <div class="filter-group">
+            <select id="eraFilter" class="filter-select" aria-label="Filter by era">
+              <option value="all">All Release Eras</option>
+              <option value="2024-2026">2024 – 2026 (Latest)</option>
+              <option value="2016-2023">2016 – 2023 (Modern)</option>
+              <option value="2000-2015">2000 – 2015 (Classic Retro)</option>
+            </select>
+
+            <select id="sizeFilter" class="filter-select" aria-label="Filter by US size">
+              <option value="all">All Sizes (US)</option>
+              <option value="7">US 7</option>
+              <option value="7.5">US 7.5</option>
+              <option value="8">US 8</option>
+              <option value="8.5">US 8.5</option>
+              <option value="9">US 9</option>
+              <option value="9.5">US 9.5</option>
+              <option value="10">US 10</option>
+              <option value="10.5">US 10.5</option>
+              <option value="11">US 11</option>
+              <option value="11.5">US 11.5</option>
+              <option value="12">US 12</option>
+              <option value="13">US 13</option>
+            </select>
+
+            <select id="sortSelect" class="filter-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="year-desc">Release: Newest First</option>
+              <option value="year-asc">Release: Oldest First</option>
+              <option value="gain-desc">Highest Above Retail</option>
+            </select>
+
+            <label class="price-range-wrap" for="maxPriceRange">
+              <span>Max: <strong class="mono" id="maxPriceValue">$1,600</strong></span>
+              <input id="maxPriceRange" type="range" min="180" max="1600" step="20" value="1600" />
+            </label>
+
+            <label class="toggle-direct" title="Show only editions with direct studio photography">
+              <input type="checkbox" id="directPhotoOnly" />
+              <span>Studio Photos Only</span>
+            </label>
+
+            <button type="button" class="reset-filters" id="resetFiltersBtn" hidden>Reset</button>
+          </div>
+
+          <div class="view-toggle" role="group" aria-label="Layout view">
+            <button type="button" class="view-btn active" id="gridViewBtn" aria-pressed="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+              Grid
+            </button>
+            <button type="button" class="view-btn" id="timelineViewBtn" aria-pressed="false">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              Timeline
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Grid / Timeline Mount -->
+        <div id="catalogMount"></div>
+      </div>
+    </section>
+
+    <!-- Evolution / All Versions Guide -->
+    <section class="evolution-section" id="evolution">
+      <div class="container">
+        <div class="section-kicker">Silhouette Architecture</div>
+        <h2 class="section-title">Five Generations of the Four</h2>
+        <p class="evolution-lead">
+          From the hardwood debut of 1989 to the skate-ready SB retool and low-profile RM restomod — click any version family below to filter the marketplace instantly.
+        </p>
+        <div class="era-grid" id="eraGrid"></div>
+      </div>
+    </section>
+
+    <!-- Authenticity Guarantee -->
+    <section class="auth-section" id="authenticity">
+      <div class="container">
+        <div class="auth-card">
+          <div>
+            <div class="section-kicker">Buyer Protection</div>
+            <h2 class="section-title">Every Pair Passes Our Vault Check</h2>
+            <p class="hero-desc" style="margin-top:14px;margin-bottom:22px;">
+              Before any Air Jordan 4 ships to your door, our specialists inspect silhouette cut, midsole paint speckles, stitching density, UV ink reactions, and serial box barcodes. Verified pairs leave with a tamper-proof NFC hangtag.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" id="openSellFromAuthBtn">List Your Pair</button>
+              <a href="#catalog" class="btn btn-outline">Use Code: FLIGHT10</a>
+            </div>
+          </div>
+          <div class="auth-steps">
+            <div class="auth-step">
+              <div class="auth-step-num">01 / SHAPE</div>
+              <h4>Last & Netting Angle</h4>
+              <p>Cross-checked against Tinker Hatfield’s OG heel tab height, wing eyelets, and diamond mesh pitch.</p>
+            </div>
+            <div class="auth-step">
+              <div class="auth-step-num">02 / MATERIAL</div>
+              <h4>Leather & Nubuck Feel</h4>
+              <p>Grain tumble, suede nap movement, and Nike SB forefoot softness verified by hand.</p>
+            </div>
+            <div class="auth-step">
+              <div class="auth-step-num">03 / UV & STITCH</div>
+              <h4>Blacklight & Insole</h4>
+              <p>Zero hidden guideline marks, verified strobel stitching, and factory date code match.</p>
+            </div>
+            <div class="auth-step">
+              <div class="auth-step-num">04 / SEAL</div>
+              <h4>NFC Vault Tag</h4>
+              <p>Tamper-evident serialized tag and escrow payout protection until confirmed delivered.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand">
+            <span class="brand-mark" style="background:#fff;color:#111110;">4</span>
+            <span class="brand-text">
+              <span class="brand-name" style="color:#fff;">IV Vault</span>
+              <span class="brand-sub" style="color:#96928a;">Complete AJ4 Archive</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            Independent showcase marketplace dedicated exclusively to every version of the Air Jordan 4 — OG 1989s, Retros, Collaborations, Nike SB, RM, and SE reserves.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Versions</h4>
+          <ul>
+            <li><button type="button" data-footer-cat="og">OG 1989 Quartet</button></li>
+            <li><button type="button" data-footer-cat="retro">Retro Icons</button></li>
+            <li><button type="button" data-footer-cat="collab">Collaborations</button></li>
+            <li><button type="button" data-footer-cat="sb">Nike SB x AJ4</button></li>
+            <li><button type="button" data-footer-cat="rm">Jordan 4 RM</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Marketplace</h4>
+          <ul>
+            <li><button type="button" id="footerSellBtn">Sell / Consign a Pair</button></li>
+            <li><button type="button" id="footerWishlistBtn">Saved Watchlist</button></li>
+            <li><button type="button" id="footerOrdersBtn">Order History</button></li>
+            <li><button type="button" id="footerCartBtn">Shopping Bag</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Demo Perks</h4>
+          <ul>
+            <li>Promo code: <span class="mono" style="color:#fff;">FLIGHT10</span></li>
+            <li>Free shipping over $600</li>
+            <li>Simulated instant-match bids</li>
+            <li>Persistent local bag & orders</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 IV Vault — Concept Storefront & Archive Demo (no real charges are processed).</span>
+        <span class="mono">Air Jordan 4 • 1989–2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Compare Dock -->
+  <div class="compare-dock" id="compareDock" aria-live="polite">
+    <div class="compare-dock-items" id="compareDockItems"></div>
+    <button type="button" class="btn btn-accent btn-sm" id="openCompareBtn">Compare</button>
+    <button type="button" class="remove-btn" id="clearCompareBtn" style="color:#b7b4ab;">Clear</button>
+  </div>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Product Detail Modal -->
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-panel" id="detailPanel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close product detail">&times;</button>
+      <div id="detailContent"></div>
+    </div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div class="modal" id="compareModal" role="dialog" aria-modal="true" aria-label="Compare Jordan 4 versions">
+    <div class="modal-panel medium">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close compare modal">&times;</button>
+      <div class="modal-pad">
+        <h3>Side-by-Side Comparison</h3>
+        <p class="modal-lead">Compare build specs, release eras, materials, and market delta across selected editions.</p>
+        <div id="compareContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout">
+    <div class="modal-panel narrow">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close checkout">&times;</button>
+      <div class="modal-pad" id="checkoutContent"></div>
+    </div>
+  </div>
+
+  <!-- Sell / Consign Modal -->
+  <div class="modal" id="sellModal" role="dialog" aria-modal="true" aria-label="Sell your Air Jordan 4">
+    <div class="modal-panel narrow">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close sell modal">&times;</button>
+      <div class="modal-pad" id="sellContent"></div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Drawer -->
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="drawer-head">
+      <h3>Your Bag <span class="mono" id="cartDrawerCount" style="font-size:15px;color:var(--muted);"></span></h3>
+      <button type="button" class="icon-btn" data-close-modal aria-label="Close shopping bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot"></div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside class="drawer" id="wishlistDrawer" aria-label="Saved watchlist">
+    <div class="drawer-head">
+      <h3>Watchlist</h3>
+      <button type="button" class="icon-btn" data-close-modal aria-label="Close watchlist">&times;</button>
+    </div>
+    <div class="drawer-body" id="wishlistBody"></div>
+  </aside>
+
+  <!-- Orders Drawer -->
+  <aside class="drawer" id="ordersDrawer" aria-label="Order history">
+    <div class="drawer-head">
+      <h3>Vault Orders</h3>
+      <button type="button" class="icon-btn" data-close-modal aria-label="Close orders">&times;</button>
+    </div>
+    <div class="drawer-body" id="ordersBody"></div>
+  </aside>
+
+  <!-- Toast Stack -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
